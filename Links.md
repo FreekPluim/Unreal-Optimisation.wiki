@@ -1,5 +1,5 @@
-[Beginner Mistakes in Unreal Engine (And How To Avoid Them!)](https://www.youtube.com/watch?v=7QiiWGV-KMg) \n
-[15 Tips for Clean and Tidy Blueprints in Unreal Engine](https://www.youtube.com/watch?v=4D5UfHZx_qU)
+[Beginner Mistakes in Unreal Engine (And How To Avoid Them!)](https://www.youtube.com/watch?v=7QiiWGV-KMg)<br />
+[15 Tips for Clean and Tidy Blueprints in Unreal Engine](https://www.youtube.com/watch?v=4D5UfHZx_qU)<br />
 
 
 ***
