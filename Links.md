@@ -1,5 +1,8 @@
-[Beginner Mistakes in Unreal Engine (And How To Avoid Them!)](https://www.youtube.com/watch?v=7QiiWGV-KMg)
+[Beginner Mistakes in Unreal Engine (And How To Avoid Them!)](https://www.youtube.com/watch?v=7QiiWGV-KMg) \n
 [15 Tips for Clean and Tidy Blueprints in Unreal Engine](https://www.youtube.com/watch?v=4D5UfHZx_qU)
+
+
+***
 
 ### Communication between scripts
 [How To Commnicate With EVERYTHING in UE5.3 - Blueprint Communication made EASY](https://www.youtube.com/watch?v=KNfmHFJSKNI)
