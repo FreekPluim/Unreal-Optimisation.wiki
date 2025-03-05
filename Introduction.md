@@ -27,7 +27,8 @@ Programmers: <br />
 **Freek (Me)** - Game Programming / Optimisation <br />
 
 
-
+## The Assignment
+My assignment during these 20 weeks is to make a coherent report about how to properly optimize unreal engine for smaller games and what guidelines to follow. I will also be diving into blueprints, looking at what blueprint nodes to avoid, alternatives for these more intensive blueprint nodes and cases where you don't have to worry too much about these small optimizations.
 
 
 
