@@ -1,4 +1,3 @@
-# Introduction
 This wiki is both a guide to proper optimization of Unreal Engine, a general explanation of the project we, as a team, are working on, and a blog of the actions performed to get to this point.
 
 ## - The Project
