@@ -5,10 +5,10 @@ The game i will be trying to optimize during these 20 weeks is called [Shadow's 
 
 Shadow's of Singraven uses the legend of the Nun of Singraven. The legend goes that over 500 years ago, the manor Singraven was a convent. The nuns there lived in the image of god. However, one nun was more curious about the people outside the convent. The would sneak out, go to pubs and talk to locals. She was a very kind a curious soul. But, the other nuns thought this was a sin and the mother superior sentenced her to be buried alive in the walls of the manor. only leaving a hole in the all for her to breath and be fed through, this didn't happen often doh. All throughout the day and night you could hear her wailing and screaming. Until, one day, it stopped. The nun had passed away. Later the locals began reporting seeing the nun still roaming the land and the estate. Of course if this all truly happened we do not know, but it does make for a good story in the bar.
 
-In the game, you play as Jan. The last witch hunter hired to investigate the strange happenings at Singraven manor. Finding out the story of what happened to the nun all the while she is stalking and hunting you. Learning about what happened to her, how she was wronged and that she is not there to hurt anyone but just wants to find peace. The game is a first person, narrative, horror, puzzle game with a semi open world environment.
+In the game, you play as Jan. The last witch hunter hired to investigate the strange happenings at Singraven manor. Finding out the story of what happened to the nun all the while she is stalking and hunting you. Learning about what happened to her, how she was wronged and that she is not there to hurt anyone but just wants to find peace. The game is a first person, narrative, horror, puzzle game with a semi open world environment. The project was created in Unreal Engine 5.4.4.
 
 ### The Team
-During this project we will be working with 10 people. <br />
+During this project we will be working with 10 people. With Mark Boerrigter as project manager <br />
 
 Artists: <br />
 **Anastasiy** - Lead artist / VFX <br />
