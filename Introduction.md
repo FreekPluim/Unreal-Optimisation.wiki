@@ -15,12 +15,16 @@ During this project we will be working with 10 people. </br>
 Artists: </br>
 Anastasiy - Lead artist / VFX 
 </br>
+
 Trim - AI art / 3D 
 </br>
+
 Rumen - Environment / 3D 
 </br>
+
 Emanuel - Texturing / Character design / Character modelling, rigging, animation 
 </br>
+
 
 
 
