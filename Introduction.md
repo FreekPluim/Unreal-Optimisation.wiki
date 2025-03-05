@@ -9,11 +9,25 @@ In the game, you play as Jan. The last witch hunter hired to investigate the str
 
 ### The Team
 During this project we will be working with 10 people. <br />
+
 Artists: <br />
-Anastasiy - Lead artist / VFX <br />
-Trim - AI art / 3D <br />
-Rumen - Environment / 3D <br />
-Emanuel - Texturing / Character design / Character modelling, rigging, animation <br />
+**Anastasiy ** - Lead artist / VFX <br />
+**Trim ** - AI art / 3D <br />
+**Rumen ** - Environment / 3D <br />
+**Emanuel ** - Texturing / Character design / Character modelling, rigging, animation <br />
+
+Designers: <br />
+**Adrian** - Puzzle design / Level Design <br />
+**Angelina** - Narative Design / Puzzle Design <br />
+**Wouter** - Sound Design <br />
+**Oleksandra** - Texturing / Character design / Character modelling, rigging, animation <br />
+
+Programmers: <br />
+**Tygo** - Game programming / Tooling <br />
+**Freek (Me)** - Game Programming / Optimisation <br />
+
+
+
 
 
 
